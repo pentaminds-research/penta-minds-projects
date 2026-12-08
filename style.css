@@ -714,6 +714,15 @@
     
         }
         
+    #emailButton {
+    display:inline-block;
+    padding:0.85rem 1.7rem;
+    border-radius:999px;
+    background: var(--navy); 
+    color: var(--white);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    }
 
     .btn-orange {
           
@@ -2022,14 +2031,14 @@
 }
 
 /* Social links */
-.pm-contact__socials {
+#emailButton,.pm-contact__socials {
   align-items: center;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
 }
 
-.pm-contact__social {
+#emailButton,.pm-contact__social {
   align-items: center;
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 999px;
@@ -2047,6 +2056,7 @@
               color 180ms ease;
 }
 
+#emailButton:hover,
 .pm-contact__social:hover {
   background: var(--pm-contact-orange);
   border-color: var(--pm-contact-orange);
